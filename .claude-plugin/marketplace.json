@@ -1,0 +1,1 @@
+{"name":"jstack","owner":{"name":"xingjun1015"},"description":"jstack plan-build-review-test pipeline","plugins":[{"name":"jstack","source":"./","description":"Plan-build-review-test pipeline: start (router), simple, sequential, parallel, pick-best"}]}
