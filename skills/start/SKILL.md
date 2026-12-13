@@ -10,7 +10,7 @@ The task is the skill args. If there are no args, take it from the conversation.
 ## Pick the mode (simple, sequential or parallel only)
 1. User named `simple`, `sequential` or `parallel` -> use it.
 2. Otherwise spot-read the code (use `codegraph_explore` if `.codegraph/` exists and the tool is available) and split the task into chunks:
-   - Small and contained: one area, at most about 3 files and 50 changed lines, no schema change, auth, money or security logic, nothing the user would want a written plan for -> `jstack:simple`.
+   - Small and contained: one area, at most about 5 files and 100 changed lines, no schema change, auth, money or security logic, nothing the user would want a written plan for -> `jstack:simple`.
    - Chunks need each other's output (schema before API before UI, one file feeds the next), or there is only one chunk and it is not small -> `jstack:sequential`.
    - Two or more chunks own disjoint files and need nothing from each other -> `jstack:parallel`. If only part of the task is independent, use `jstack:parallel`; its plan puts dependent chunks in later waves.
    - Unsure between sequential and parallel -> `jstack:sequential` (safer). Unsure whether it is small -> not small.
